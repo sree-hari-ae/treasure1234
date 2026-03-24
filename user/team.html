@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Team Lobby – Treasure Hunt</title>
+  <link rel="stylesheet" href="team.css">
+</head>
+<body>
+
+<div class="page-header">
+  <h2>🏕 Team Lobby</h2>
+  <span class="room-badge" id="playerCount">Loading…</span>
+</div>
+
+<!-- CREATE TEAM -->
+<div class="create-team" id="createRow">
+  <input type="text" id="teamNameInput" placeholder="Enter team name…" maxlength="30">
+  <button id="createTeamBtn">+ Create</button>
+</div>
+
+<!-- TEAM LIST -->
+<div id="teamList"></div>
+
+<script src="team.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap');
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --gold:   #f7c600;
+  --gold2:  #d6a800;
+  --bg:     #080600;
+  --card:   #130f04;
+  --card2:  #1c1608;
+  --border: rgba(247,198,0,0.2);
+  --text:   #f0e8d0;
+  --muted:  #9a8a6a;
+  --font-h: 'Cinzel', serif;
+  --font-b: 'Nunito', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  background-image: radial-gradient(ellipse at 20% 0%, rgba(247,198,0,0.07) 0%, transparent 60%);
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: var(--font-b);
+  color: var(--text);
+  padding: 20px 16px;
+  padding-bottom: max(20px, env(safe-area-inset-bottom));
+}
+
+/* ── HEADER ───────────────────────────────────────────────── */
+.page-header {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-family: var(--font-h);
+  font-size: clamp(22px, 6vw, 30px);
+  color: var(--gold);
+  text-shadow: 0 0 20px rgba(247,198,0,0.4);
+  letter-spacing: 1px;
+}
+
+.page-header p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ── ROOM LIST ────────────────────────────────────────────── */
+#roomsContainer {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.room {
+  background: linear-gradient(135deg, var(--card2), var(--card));
+  padding: 18px 20px;
+  border-radius: 16px;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 64px;
+}
+
+.room:hover, .room:active {
+  border-color: rgba(247,198,0,0.6);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(247,198,0,0.12);
+}
+
+.room:active { transform: scale(0.98); }
+
+.room-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.room-arrow {
+  font-size: 20px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+#roomCount {
+  width: 100%;
+  max-width: 480px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 16px;
+  padding-left: 4px;
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--muted);
+  padding: 40px 0;
+  font-size: 14px;
+}
